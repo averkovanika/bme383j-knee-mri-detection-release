@@ -1,0 +1,22 @@
+{
+ "run": "partial_resnet18_fold2",
+ "arch": "resnet18.tv_in1k",
+ "partial": "resnet_layer4",
+ "bb_lr": 0.0001,
+ "bb_wd": 0.0001,
+ "llrd": 1.0,
+ "drop_path": 0.0,
+ "fold": 2,
+ "epochs": 20,
+ "res": 224,
+ "k": 12,
+ "k_eval": 42,
+ "bs": 8,
+ "workers": 32,
+ "seed": 42,
+ "labels": "labels_12_v2.csv",
+ "target": "jev_hybrid",
+ "mirror_p": 0.5,
+ "head_lr": 0.003,
+ "head_wd": 0.0001
+}

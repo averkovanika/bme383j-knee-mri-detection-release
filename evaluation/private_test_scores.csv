@@ -1,0 +1,16 @@
+model,encoder,input,private_macro_roc_auc,kaggle_inference_settings
+frozen,resnet18,reference,0.768,KNEE_MODEL=frozen KNEE_ENCODER=resnet18 KNEE_SMOOTH4=0
+frozen,dinov2s,reference,0.747,KNEE_MODEL=frozen KNEE_ENCODER=dinov2s KNEE_SMOOTH4=0
+frozen,dinov3s,reference,0.782,KNEE_MODEL=frozen KNEE_ENCODER=dinov3s KNEE_SMOOTH4=0
+partial,resnet18,reference,0.850,KNEE_MODEL=partial KNEE_ENCODER=resnet18 KNEE_SMOOTH4=0
+partial,dinov2s,reference,0.865,KNEE_MODEL=partial KNEE_ENCODER=dinov2s KNEE_SMOOTH4=0
+partial,dinov3s,reference,0.866,KNEE_MODEL=partial KNEE_ENCODER=dinov3s KNEE_SMOOTH4=0
+hotelling,resnet18,reference,0.731,KNEE_MODEL=hotelling KNEE_ENCODER=resnet18 KNEE_SMOOTH4=0
+hotelling,dinov2s,reference,0.746,KNEE_MODEL=hotelling KNEE_ENCODER=dinov2s KNEE_SMOOTH4=0
+hotelling,dinov3s,reference,0.769,KNEE_MODEL=hotelling KNEE_ENCODER=dinov3s KNEE_SMOOTH4=0
+frozen,resnet18,4x4,0.754,KNEE_MODEL=frozen KNEE_ENCODER=resnet18 KNEE_SMOOTH4=1
+frozen,dinov2s,4x4,0.734,KNEE_MODEL=frozen KNEE_ENCODER=dinov2s KNEE_SMOOTH4=1
+frozen,dinov3s,4x4,0.768,KNEE_MODEL=frozen KNEE_ENCODER=dinov3s KNEE_SMOOTH4=1
+partial,resnet18,4x4,0.844,KNEE_MODEL=partial KNEE_ENCODER=resnet18 KNEE_SMOOTH4=1
+partial,dinov2s,4x4,0.859,KNEE_MODEL=partial KNEE_ENCODER=dinov2s KNEE_SMOOTH4=1
+partial,dinov3s,4x4,0.851,KNEE_MODEL=partial KNEE_ENCODER=dinov3s KNEE_SMOOTH4=1
